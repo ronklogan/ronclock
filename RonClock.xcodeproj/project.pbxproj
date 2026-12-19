@@ -1,0 +1,398 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 50;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		4B6C52B8251930CC005E2C50 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4B6C52B7251930CC005E2C50 /* AppDelegate.swift */; };
+		4B6C52BA251930CC005E2C50 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4B6C52B9251930CC005E2C50 /* ContentView.swift */; };
+		4B6C52BC251930CD005E2C50 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 4B6C52BB251930CD005E2C50 /* Assets.xcassets */; };
+		4B6C52BF251930CD005E2C50 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 4B6C52BE251930CD005E2C50 /* Preview Assets.xcassets */; };
+		4B6C52C2251930CD005E2C50 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 4B6C52C0251930CD005E2C50 /* Main.storyboard */; };
+		4BE746E0251A6D9100EADE8D /* Notifications.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4BE746DF251A6D9100EADE8D /* Notifications.swift */; };
+		4BE746E3251A741A00EADE8D /* UserDefault.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4BE746E2251A741A00EADE8D /* UserDefault.swift */; };
+		E4AF860C2522DBF500D25160 /* DSEG7Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = E4AF860B2522DBF500D25160 /* DSEG7Extensions.swift */; };
+		E4AF86212522E53F00D25160 /* DSEG-LICENSE.txt in Resources */ = {isa = PBXBuildFile; fileRef = E4AF861F2522E53F00D25160 /* DSEG-LICENSE.txt */; };
+		E4AF86222522E53F00D25160 /* DSEG7Classic-BoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = E4AF86202522E53F00D25160 /* DSEG7Classic-BoldItalic.ttf */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		4B6C52B4251930CC005E2C50 /* RonClock.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = RonClock.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		4B6C52B7251930CC005E2C50 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		4B6C52B9251930CC005E2C50 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		4B6C52BB251930CD005E2C50 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		4B6C52BE251930CD005E2C50 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		4B6C52C1251930CD005E2C50 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		4B6C52C3251930CD005E2C50 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		4B6C52C4251930CD005E2C50 /* RonClock.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = RonClock.entitlements; sourceTree = "<group>"; };
+		4BE746DF251A6D9100EADE8D /* Notifications.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Notifications.swift; sourceTree = "<group>"; };
+		4BE746E2251A741A00EADE8D /* UserDefault.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserDefault.swift; sourceTree = "<group>"; };
+		E42E7A2B289B7E1F009D64C9 /* RonClockRelease.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = RonClockRelease.entitlements; sourceTree = "<group>"; };
+		E4AF860B2522DBF500D25160 /* DSEG7Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DSEG7Extensions.swift; sourceTree = "<group>"; };
+		E4AF861F2522E53F00D25160 /* DSEG-LICENSE.txt */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = "DSEG-LICENSE.txt"; sourceTree = "<group>"; };
+		E4AF86202522E53F00D25160 /* DSEG7Classic-BoldItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "DSEG7Classic-BoldItalic.ttf"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		4B6C52B1251930CC005E2C50 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		4B6C52AB251930CC005E2C50 = {
+			isa = PBXGroup;
+			children = (
+				4B6C52B6251930CC005E2C50 /* RonClock */,
+				4B6C52B5251930CC005E2C50 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		4B6C52B5251930CC005E2C50 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				4B6C52B4251930CC005E2C50 /* RonClock.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		4B6C52B6251930CC005E2C50 /* RonClock */ = {
+			isa = PBXGroup;
+			children = (
+				E42E7A2B289B7E1F009D64C9 /* RonClockRelease.entitlements */,
+				E4AF86122522DE4200D25160 /* Fonts */,
+				4B6C52B7251930CC005E2C50 /* AppDelegate.swift */,
+				4B6C52BB251930CD005E2C50 /* Assets.xcassets */,
+				4B6C52B9251930CC005E2C50 /* ContentView.swift */,
+				E4AF860B2522DBF500D25160 /* DSEG7Extensions.swift */,
+				4B6C52C3251930CD005E2C50 /* Info.plist */,
+				4B6C52C0251930CD005E2C50 /* Main.storyboard */,
+				4BE746DF251A6D9100EADE8D /* Notifications.swift */,
+				4B6C52BD251930CD005E2C50 /* Preview Content */,
+				4B6C52C4251930CD005E2C50 /* RonClock.entitlements */,
+				4BE746E2251A741A00EADE8D /* UserDefault.swift */,
+			);
+			path = RonClock;
+			sourceTree = "<group>";
+		};
+		4B6C52BD251930CD005E2C50 /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				4B6C52BE251930CD005E2C50 /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		E4AF86122522DE4200D25160 /* Fonts */ = {
+			isa = PBXGroup;
+			children = (
+				E4AF86132522DE5500D25160 /* DSEG7 Classic */,
+			);
+			path = Fonts;
+			sourceTree = "<group>";
+		};
+		E4AF86132522DE5500D25160 /* DSEG7 Classic */ = {
+			isa = PBXGroup;
+			children = (
+				E4AF861F2522E53F00D25160 /* DSEG-LICENSE.txt */,
+				E4AF86202522E53F00D25160 /* DSEG7Classic-BoldItalic.ttf */,
+			);
+			path = "DSEG7 Classic";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		4B6C52B3251930CC005E2C50 /* RonClock */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4B6C52C7251930CD005E2C50 /* Build configuration list for PBXNativeTarget "RonClock" */;
+			buildPhases = (
+				4B6C52B0251930CC005E2C50 /* Sources */,
+				4B6C52B1251930CC005E2C50 /* Frameworks */,
+				4B6C52B2251930CC005E2C50 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = RonClock;
+			productName = RonClock;
+			productReference = 4B6C52B4251930CC005E2C50 /* RonClock.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		4B6C52AC251930CC005E2C50 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1200;
+				LastUpgradeCheck = 1250;
+				TargetAttributes = {
+					4B6C52B3251930CC005E2C50 = {
+						CreatedOnToolsVersion = 12.0;
+					};
+				};
+			};
+			buildConfigurationList = 4B6C52AF251930CC005E2C50 /* Build configuration list for PBXProject "RonClock" */;
+			compatibilityVersion = "Xcode 9.3";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 4B6C52AB251930CC005E2C50;
+			productRefGroup = 4B6C52B5251930CC005E2C50 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				4B6C52B3251930CC005E2C50 /* RonClock */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		4B6C52B2251930CC005E2C50 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4B6C52C2251930CD005E2C50 /* Main.storyboard in Resources */,
+				E4AF86212522E53F00D25160 /* DSEG-LICENSE.txt in Resources */,
+				4B6C52BF251930CD005E2C50 /* Preview Assets.xcassets in Resources */,
+				4B6C52BC251930CD005E2C50 /* Assets.xcassets in Resources */,
+				E4AF86222522E53F00D25160 /* DSEG7Classic-BoldItalic.ttf in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		4B6C52B0251930CC005E2C50 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E4AF860C2522DBF500D25160 /* DSEG7Extensions.swift in Sources */,
+				4BE746E3251A741A00EADE8D /* UserDefault.swift in Sources */,
+				4BE746E0251A6D9100EADE8D /* Notifications.swift in Sources */,
+				4B6C52BA251930CC005E2C50 /* ContentView.swift in Sources */,
+				4B6C52B8251930CC005E2C50 /* AppDelegate.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		4B6C52C0251930CD005E2C50 /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				4B6C52C1251930CD005E2C50 /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		4B6C52C5251930CD005E2C50 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 12.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		4B6C52C6251930CD005E2C50 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 12.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+			};
+			name = Release;
+		};
+		4B6C52C8251930CD005E2C50 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = RonClock/RonClock.entitlements;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				DEVELOPMENT_ASSET_PATHS = "\"RonClock/Preview Content\"";
+				DEVELOPMENT_TEAM = MP43AX6JAH;
+				ENABLE_PREVIEWS = YES;
+				INFOPLIST_FILE = RonClock/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = RonClock;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 12.0;
+				MARKETING_VERSION = 1.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ronklogan.RonClock;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		4B6C52C9251930CD005E2C50 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = RonClock/RonClockRelease.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				DEVELOPMENT_ASSET_PATHS = "\"RonClock/Preview Content\"";
+				DEVELOPMENT_TEAM = MP43AX6JAH;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				INFOPLIST_FILE = RonClock/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = RonClock;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 12.0;
+				MARKETING_VERSION = 1.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ronklogan.RonClock;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		4B6C52AF251930CC005E2C50 /* Build configuration list for PBXProject "RonClock" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4B6C52C5251930CD005E2C50 /* Debug */,
+				4B6C52C6251930CD005E2C50 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4B6C52C7251930CD005E2C50 /* Build configuration list for PBXNativeTarget "RonClock" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4B6C52C8251930CD005E2C50 /* Debug */,
+				4B6C52C9251930CD005E2C50 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 4B6C52AC251930CC005E2C50 /* Project object */;
+}

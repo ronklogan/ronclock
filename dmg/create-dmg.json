@@ -1,0 +1,30 @@
+{
+  "title": "RonClock",
+  "background": "background-800x400.png",
+  "background-color": "silver",
+  "icon": "RonClock.icns",
+  "icon-size": 128,
+  "code-sign": {
+    "signing-identity": "Developer ID Application: Ron Logan"
+  },
+  "window": {
+    "size": {
+      "width": 800,
+      "height": 400
+    }
+  },
+  "contents": [
+    {
+      "x": 650,
+      "y": 200,
+      "type": "link",
+      "path": "/Applications"
+    },
+    {
+      "x": 150,
+      "y": 200,
+      "type": "file",
+      "path": "RonClock.app"
+    }
+  ]
+}
